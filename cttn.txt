@@ -1,0 +1,11 @@
+config/fungsi.php, assets/js/app.js
+admin/user/{index,form,proses}.php
+admin/tarif/{index,form,proses}.php
+admin/area/{index,form,proses}.php
+admin/pelanggan/{index,form,proses}.php
+admin/log/index.php
+petugas/transaksi/{index,tambah,proses,nota}.php
+petugas/pembayaran/{index,bayar}.php
+petugas/struk/index.php
+petugas/pengaturan/index.php
+owner/rekap/index.php
